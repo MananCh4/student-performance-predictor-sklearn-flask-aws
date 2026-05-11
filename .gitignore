@@ -1,0 +1,32 @@
+# Data files - too large for git
+data/
+
+# Model files
+*.joblib
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env
+
+# Mac system files
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+
+# Docker wheels
+wheels/
+
+# AWS
+*.zip
+Dockerrun.aws.json
+*.png

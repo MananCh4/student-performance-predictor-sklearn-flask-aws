@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel
 import joblib
 import pandas as pd
@@ -44,7 +45,8 @@ class studentInput(BaseModel):
 
 @app.get("/")
 def home():
-    return {"message": "Student Performance Predictor API is running"}
+    # redirect to docs page automatically
+    return RedirectResponse(url="/docs")
 
 @app.post("/predict")
 def predict(data: studentInput):
